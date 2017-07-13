@@ -1,5 +1,18 @@
 ## The Rules
 ### Basics
 The Design should be simple, creative, modern and responsable. So that you can read, see and watch text, pictures and videos. It should also be self-explanatory and intiuitive. So the important tings should be every time available.
+
+### Templates
+I don't want to use Templates because of licence conflicts. I will watch, analyze and re-code some parts of templates so that it fit's in the whole FK-Website. So I want to use more than one Templates for the website. A list of examples how it should look are in the following table:
+
+| Template Name                                               | What mabe could be used for                             |
+| ----------------------------------------------------------- | -------------------------------------------------------:|
+| [Airspace](http://jekyllthemes.org/themes/airspace/)        | Paralex (?) Effect, Background, Part of Header & Footer |
+| [Jalpc](http://jekyllthemes.org/themes/Jalpc-jekyll-theme/) |                                                         |
+| [Moon](http://jekyllthemes.org/themes/moon/)                | Reading Time, Galery Effect, Boxes                      |
+| [Artist Theme](http://jekyllthemes.org/themes/artist-theme/)| The "Pictures" for a special Gallery View or impresions |
+| [Spectral](http://jekyllthemes.org/themes/spectral/)| As Startpage, the opening, paralex effect, different sections   |
+| [YAX-Coming-soon](http://jekyllthemes.org/themes/YAX-Coming-soon/)| Countdown                                         |
+| [creative theme](http://jekyllthemes.org/themes/creative-theme/)|Header, different sections, pictures section, foote r|
 ***
 Some stuff will come soon ...
