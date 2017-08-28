@@ -21,4 +21,7 @@ I want to use a header/Navbar that's transparent and fixed at the top. But when 
 
 [Navbar Tutorial](http://bloopark.de/blog/the-bloopark-times-english-2/post/odoo-tutorial-transparente-fixed-top-navbar-131#blog_content)
 ***
+
+### Some other nice Stuff
+[Forty](https://andrewbanchich.gitlab.io/forty-jekyll-theme/)
 Some stuff will come soon ...
