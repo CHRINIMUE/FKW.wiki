@@ -20,8 +20,8 @@ I don't want to use Templates because of licence conflicts. I will watch, analyz
 I want to use a header/Navbar that's transparent and fixed at the top. But when you scroll down it will change the color to a definied color.
 
 [Navbar Tutorial](http://bloopark.de/blog/the-bloopark-times-english-2/post/odoo-tutorial-transparente-fixed-top-navbar-131#blog_content)
-***
 
 ### Some other nice Stuff
 [Forty](https://andrewbanchich.gitlab.io/forty-jekyll-theme/)
+***
 Some stuff will come soon ...
