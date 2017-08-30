@@ -14,8 +14,9 @@ I don't want to use Templates because of licence conflicts. I will watch, analyz
 |[Spectral](http://jekyllthemes.org/themes/spectral/)|As Startpage, the opening, paralex effect, different sections   |
 |[YAX-Coming-soon](http://jekyllthemes.org/themes/YAX-Coming-soon/)| Countdown                                        |
 |[creative theme](http://jekyllthemes.org/themes/creative-theme/)|Header, different sections, pictures section, footer|
-|[Bootstrap Cards](https://s.bootsnipp.com/iframe/nrgKN#) | The cards for example events, people, goups, etc.         |
-
+|[Bootstrap Cards](https://s.bootsnipp.com/iframe/nrgKN) | The cards for example events, people, goups, etc.         |
+|[Agency](https://github.com/y7kim/agency-jekyll-theme)  | The Landingpage for the Website |
+|[Clean Blog](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll) | For the Top of every page |
 ### Navigation (Header)
 I want to use a header/Navbar that's transparent and fixed at the top. But when you scroll down it will change the color to a definied color.
 
