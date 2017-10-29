@@ -17,6 +17,7 @@ I don't want to use Templates because of licence conflicts. I will watch, analys
 |[Bootstrap Cards](https://s.bootsnipp.com/iframe/nrgKN) | The cards for example events, people, groups, etc.         |
 |[Agency](https://github.com/y7kim/agency-jekyll-theme)  | The Landingpage for the Website |
 |[Clean Blog](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll) | For the Top of every page |
+|[westonthayer Portfolio](http://westonthayer.com/)| The Footer|
 ### Navigation (Header)
 I want to use a header/Navbar that's transparent and fixed at the top. But when you scroll down it will change the color to a defined color.
 
